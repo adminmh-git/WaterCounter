@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Water Counter
+## Notes: Counts how much water (and food) your mage has conjured, per character and for the whole account. Hover conjured water or Conjure Water, or type /water.
+## Author: nero
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Drink_18
+## SavedVariables: WaterCounterDB
+
+Data.lua
+Core.lua
+Commands.lua
